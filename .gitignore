@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.venv/
+.yfinance-cache/
+.env
+.streamlit/
+.DS_Store
+*.log
